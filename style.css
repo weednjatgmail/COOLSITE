@@ -1,0 +1,63 @@
+* {
+    outline: 1px dotted pink;
+    min-height: 15px;
+}
+
+
+:root {
+    --cool-dark: #061130;
+    --cool-blue: #1c4bc4;
+    --cool-light: #f4f6f8;
+    --cool-yellow: #fafd61;
+
+}
+
+
+
+body {
+
+    background-color: var(--cool-blue);
+
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+
+.yellow-font {
+    color: var(--cool-yellow);
+}
+
+.white-font {
+    color: var(--cool-light);
+}
+
+.left-side {
+    width: 40%;
+}
+
+.right-side {
+    width: 40%;
+}
+
+.right-side img {
+    width: 100%;
+}
+
+
+
+nav {
+    display: flex;
+    justify-content: end;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-left: 5%;
+    margin-right: 5%;
+}
